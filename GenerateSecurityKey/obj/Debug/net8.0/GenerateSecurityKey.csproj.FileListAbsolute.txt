@@ -1,0 +1,14 @@
+D:\work\AmazonPaymentServices\GenerateSecurityKey\GenerateSecurityKey\bin\Debug\net8.0\GenerateSecurityKey.exe
+D:\work\AmazonPaymentServices\GenerateSecurityKey\GenerateSecurityKey\bin\Debug\net8.0\GenerateSecurityKey.deps.json
+D:\work\AmazonPaymentServices\GenerateSecurityKey\GenerateSecurityKey\bin\Debug\net8.0\GenerateSecurityKey.runtimeconfig.json
+D:\work\AmazonPaymentServices\GenerateSecurityKey\GenerateSecurityKey\bin\Debug\net8.0\GenerateSecurityKey.dll
+D:\work\AmazonPaymentServices\GenerateSecurityKey\GenerateSecurityKey\bin\Debug\net8.0\GenerateSecurityKey.pdb
+D:\work\AmazonPaymentServices\GenerateSecurityKey\GenerateSecurityKey\obj\Debug\net8.0\GenerateSecurityKey.GeneratedMSBuildEditorConfig.editorconfig
+D:\work\AmazonPaymentServices\GenerateSecurityKey\GenerateSecurityKey\obj\Debug\net8.0\GenerateSecurityKey.AssemblyInfoInputs.cache
+D:\work\AmazonPaymentServices\GenerateSecurityKey\GenerateSecurityKey\obj\Debug\net8.0\GenerateSecurityKey.AssemblyInfo.cs
+D:\work\AmazonPaymentServices\GenerateSecurityKey\GenerateSecurityKey\obj\Debug\net8.0\GenerateSecurityKey.csproj.CoreCompileInputs.cache
+D:\work\AmazonPaymentServices\GenerateSecurityKey\GenerateSecurityKey\obj\Debug\net8.0\GenerateSecurityKey.dll
+D:\work\AmazonPaymentServices\GenerateSecurityKey\GenerateSecurityKey\obj\Debug\net8.0\refint\GenerateSecurityKey.dll
+D:\work\AmazonPaymentServices\GenerateSecurityKey\GenerateSecurityKey\obj\Debug\net8.0\GenerateSecurityKey.pdb
+D:\work\AmazonPaymentServices\GenerateSecurityKey\GenerateSecurityKey\obj\Debug\net8.0\GenerateSecurityKey.genruntimeconfig.cache
+D:\work\AmazonPaymentServices\GenerateSecurityKey\GenerateSecurityKey\obj\Debug\net8.0\ref\GenerateSecurityKey.dll
